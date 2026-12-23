@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Solid memory",
+    "description": "Local SQLite+FTS5 long-term memory: captures conversations, stores facts with /remember, recalls compressed digests before each turn and can expand full originals on demand. Settings let you pick a chat model and API key for semantic compression and relevance screening."
+  }
+}

@@ -1,0 +1,12 @@
+# dsh-solid-memory — local long-term memory for DeepSeek Harness.
+#
+# Ships with sensible defaults only. Model, endpoint, API key, compression and
+# screening options are managed from DSH Settings -> 固化记忆 (stored in
+# `<dir of dbPath>/solid-memory.settings.json` + the DSH credential service).
+#
+# Default database location: $DSH_HOME/solid-memory/solid-memory.db
+# Override `dbPath` here (or in your profile patch) if you keep data elsewhere.
+- insert:
+    - id: dsh-solid-memory
+      name: dsh-solid-memory
+      config: {}

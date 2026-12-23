@@ -1,0 +1,18 @@
+# user data / secrets — never commit
+*.db
+*.db-wal
+*.db-shm
+*.settings.json
+glm-api-key.txt
+*.log
+
+# tooling
+node_modules/
+.tmp/
+coverage/
+
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
