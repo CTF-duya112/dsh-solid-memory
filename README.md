@@ -191,7 +191,7 @@ lib/settings.js       设置校验/持久化/预设列表
 lib/api.js            设置页 HTTP API（state/save/test/compress）
 scripts/backfill.mjs  会话日志回填
 scripts/glm-compress.mjs  离线批量压缩
-test/                 node:test 测试（25 项）
+test/                 node:test 测试（26 项，含设置页渲染冒烟）
 ```
 
 ## 开发 / 测试
@@ -200,7 +200,7 @@ test/                 node:test 测试（25 项）
 node --test test/*.test.mjs
 ```
 
-覆盖：分词、固化/去重/召回、会话隔离与预算、软删除、注入格式转义、长文保真与摘要压缩、detail 展开、原文分段读取、细节意图自动展开、GLM 客户端/筛查/失败回退/损坏 JSON 容错、后台自动压缩、设置校验/持久化/Key 只进凭证服务、HTTP 路由注册、重启后恢复设置等。
+覆盖：分词、固化/去重/召回、会话隔离与预算、软删除、注入格式转义、长文保真与摘要压缩、detail 展开、原文分段读取、细节意图自动展开、GLM 客户端/筛查/失败回退/损坏 JSON 容错、后台自动压缩、设置校验/持久化/Key 只进凭证服务、HTTP 路由注册、重启后恢复设置、设置页组件渲染等。
 
 依赖：仅 Node 24 内置模块（`node:sqlite`、`node:http`、`node:zlib`、`node:crypto`、`node:fs`…）；零 npm dependencies。
 
