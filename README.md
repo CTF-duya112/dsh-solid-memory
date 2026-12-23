@@ -221,6 +221,8 @@ node --test test/*.test.mjs
 
 ## 致谢 / 许可
 
-MIT © 2026 CTF-duya112。详见 [LICENSE](./LICENSE)。
+**The No Anthropic License 1.0**（MIT 许可正文 + 一条额外的 EXCLUDED PARTIES 条件：不向 Anthropic, PBC 及其关联实体授予任何权利）© 2026 CTF-duya112。详见 [LICENSE](./LICENSE)。
+
+> 说明：该许可在 MIT 基础上额外排除了 Anthropic 及其关联公司（按实体排除，不针对在其中工作的个人），因此不属于 OSI 定义的开源许可；SPDX 标识为 `LicenseRef-NoAnthropic`。除 Anthropic/关联实体外，其他所有人的权利与 MIT 相同：可自由使用、修改、分发、再许可、销售，只需保留版权与许可声明，并让该排除条件随副本与衍生作品传递。
 
 如果这个插件对你有帮助，欢迎给个 ⭐ 或提 Issue/PR。

@@ -2,7 +2,7 @@
   "name": "dsh-solid-memory",
   "version": "0.4.0",
   "description": "DSH 固化记忆插件：SQLite+FTS5 本地长期记忆、压缩摘要自动召回、按需回注完整原文、GLM/OpenAI 兼容模型语义压缩与智能筛查（设置页可选模型与 API Key）。",
-  "license": "MIT",
+  "license": "LicenseRef-NoAnthropic",
   "author": "CTF-duya112",
   "homepage": "https://github.com/CTF-duya112/dsh-solid-memory#readme",
   "repository": {
